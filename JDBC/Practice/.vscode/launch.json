@@ -1,0 +1,35 @@
+// {
+//     "version": "0.2.0",
+//     "configurations": [
+//         {
+//             "type": "java",
+//             "name": "Run Current Java File",
+//             "request": "launch",
+//             "mainClass": "${file}",
+//             "classpath": [".", "lib/mysql-connector-j-9.2.0.jar"]
+//         },
+//     ]
+// }
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Current Java File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "classpath": ["${workspaceFolder}", "${workspaceFolder}/lib/mysql-connector-j-9.2.0.jar"],
+            "vmArgs": "-ea",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Run JDBCe1",
+            "request": "launch",
+            "mainClass": "JDBCe1",
+            "classpath": ["${workspaceFolder}", "${workspaceFolder}/lib/mysql-connector-j-9.2.0.jar"],
+            "vmArgs": "-ea",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}
